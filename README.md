@@ -1,6 +1,6 @@
 # Olist E-commerce Analysis (SQL)
 
-![Dashboard](images/dashboard.png)
+![Dashboard](dashboard.png)
 
 ## Project Goal
 Olist is a Brazilian online marketplace. In this project, I use SQL to answer 6 business questions about sales, products, delivery, customers and payments.
@@ -30,7 +30,7 @@ File: `01_monthly_revenue.sql`
 Health & beauty was the top category by revenue (1.23M), followed by watches & gifts (1.17M) and bed, bath & table (1.02M). Bed, bath & table had the most orders (9,272) but lower revenue, because its items are cheaper. Watches & gifts earned almost as much as health & beauty with about 37% fewer orders, because each order is worth more (about 212 per order).
 File: `02_top_categories.sql`
 
-![Top categories](images/top_categories.png)
+![Top categories](pivot_top_categories.png)
 
 ### Q3. Are deliveries late, and does it hurt review scores?
 About 8% of delivered orders arrived after the promised date. These late orders had an average review score of 2.57, compared to 4.29 for on-time orders, a gap of about 1.7 stars. Late delivery is strongly linked to unhappy customers.
@@ -62,22 +62,6 @@ The Power BI dashboard (`olist_dashboard.pbix`) shows 4 charts: monthly revenue,
 - Excel: charts, PivotTable, PivotChart
 - Power BI: line, bar and column charts, report layout
 
-## Folder Structure
-```
-olist-project/
-├── olist.db
-├── 01_monthly_revenue.sql
-├── 02_top_categories.sql
-├── 03_delivery_delays.sql
-├── 04_state_revenue.sql
-├── 05_payment_types.sql
-├── 06_repeat_customers.sql
-├── olist_charts.xlsx
-├── olist_dashboard.pbix
-├── images/         (dashboard and chart pictures)
-├── results/        (CSV files of the query results)
-└── README.md
-```
 
-## Next Steps
-- Make a second version of the dashboard from the original Olist tables, so the charts filter each other
+
+
